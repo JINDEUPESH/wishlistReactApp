@@ -27,6 +27,7 @@ function App() {
   }
 
   function handleDelete(id) {
+    // deletes the wish
     const newList = todoList.filter((todo) => todo.id !== id);
     setTodoList(newList);
   }
